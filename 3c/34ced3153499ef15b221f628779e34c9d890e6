@@ -1,0 +1,14 @@
+components/sdds_finai/indicator_config.json
+  h_f430e2ee00957b 100-113,143-144,225-244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "3c34ced3153499ef15b221f628779e34c9d890e6",
+  "prompts": {},
+  "humans": {
+    "h_f430e2ee00957b": {
+      "author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
