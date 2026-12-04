@@ -1,0 +1,76 @@
+components/plasma_homeds/calendar_config.json
+  h_f430e2ee00957b 1-188
+components/plasma_homeds/calendar_grid_config.json
+  h_f430e2ee00957b 1-232
+components/plasma_homeds/meta.json
+  h_f430e2ee00957b 130-139
+themes/plasma_homeds/latest/android/android_color.json
+  h_f430e2ee00957b 1-1786
+themes/plasma_homeds/latest/android/android_fontFamily.json
+  h_f430e2ee00957b 1-142
+themes/plasma_homeds/latest/android/android_gradient.json
+  h_f430e2ee00957b 1-6738
+themes/plasma_homeds/latest/android/android_shadow.json
+  h_f430e2ee00957b 1-154
+themes/plasma_homeds/latest/android/android_shape.json
+  h_f430e2ee00957b 1-30
+themes/plasma_homeds/latest/android/android_spacing.json
+  h_f430e2ee00957b 1-47
+themes/plasma_homeds/latest/android/android_typography.json
+  h_f430e2ee00957b 1-1298
+themes/plasma_homeds/latest/ios/ios_color.json
+  h_f430e2ee00957b 1-1786
+themes/plasma_homeds/latest/ios/ios_fontFamily.json
+  h_f430e2ee00957b 1-142
+themes/plasma_homeds/latest/ios/ios_gradient.json
+  h_f430e2ee00957b 1-6738
+themes/plasma_homeds/latest/ios/ios_shadow.json
+  h_f430e2ee00957b 1-138
+themes/plasma_homeds/latest/ios/ios_shape.json
+  h_f430e2ee00957b 1-30
+themes/plasma_homeds/latest/ios/ios_spacing.json
+  h_f430e2ee00957b 1-47
+themes/plasma_homeds/latest/ios/ios_typography.json
+  h_f430e2ee00957b 1-1298
+themes/plasma_homeds/latest/meta.json
+  h_f430e2ee00957b 1-31372
+themes/plasma_homeds/latest/reactNative/reactNative_color.json
+  h_f430e2ee00957b 1-1786
+themes/plasma_homeds/latest/reactNative/reactNative_fontFamily.json
+  h_f430e2ee00957b 1-142
+themes/plasma_homeds/latest/reactNative/reactNative_gradient.json
+  h_f430e2ee00957b 1-6738
+themes/plasma_homeds/latest/reactNative/reactNative_shadow.json
+  h_f430e2ee00957b 1-98
+themes/plasma_homeds/latest/reactNative/reactNative_shape.json
+  h_f430e2ee00957b 1-30
+themes/plasma_homeds/latest/reactNative/reactNative_spacing.json
+  h_f430e2ee00957b 1-47
+themes/plasma_homeds/latest/reactNative/reactNative_typography.json
+  h_f430e2ee00957b 1-1298
+themes/plasma_homeds/latest/web/web_color.json
+  h_f430e2ee00957b 1-1786
+themes/plasma_homeds/latest/web/web_fontFamily.json
+  h_f430e2ee00957b 1-214
+themes/plasma_homeds/latest/web/web_gradient.json
+  h_f430e2ee00957b 1-1274
+themes/plasma_homeds/latest/web/web_shadow.json
+  h_f430e2ee00957b 1-42
+themes/plasma_homeds/latest/web/web_shape.json
+  h_f430e2ee00957b 1-9
+themes/plasma_homeds/latest/web/web_spacing.json
+  h_f430e2ee00957b 1-17
+themes/plasma_homeds/latest/web/web_typography.json
+  h_f430e2ee00957b 1-1298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "0b9e850c1a471cd82c56b5244e2a3fc9c98bb71a",
+  "prompts": {},
+  "humans": {
+    "h_f430e2ee00957b": {
+      "author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
