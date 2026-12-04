@@ -98,6 +98,20 @@
                 }
             ]
         },
+         "dark": {
+            "props": {
+                "backgroundColor": {
+                    "type": "color",
+                    "default": "surface.on-light.transparent-deep"
+                }
+            },
+            "binding": [
+                {
+                    "name": "view",
+                    "value": "white"
+                }
+            ]
+        },
         "white": {
             "props": {
                 "backgroundColor": {
@@ -126,7 +140,8 @@
             "values": [
                 "l",
                 "m",
-                "s"
+                "s",
+                "xs"
             ],
             "defaultValue": "l"
         },
@@ -205,6 +220,26 @@
                 "height": {
                     "type": "dimension",
                     "value": 6
+                }
+            }
+        },
+        {
+            "id": "xs",
+            "parent": null,
+            "binding": [
+                {
+                    "name": "size",
+                    "value": "xs"
+                }
+            ],
+            "props": {
+                "width": {
+                    "type": "dimension",
+                    "value": 4
+                },
+                "height": {
+                    "type": "dimension",
+                    "value": 4
                 }
             }
         }
