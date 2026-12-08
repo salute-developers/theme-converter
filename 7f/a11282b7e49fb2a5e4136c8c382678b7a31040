@@ -1,0 +1,14 @@
+components/plasma_homeds/calendar_config.json
+  h_f430e2ee00957b 77-80,112-115,148-151,189,192-195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5-gigacode.4",
+  "base_commit_sha": "7fa11282b7e49fb2a5e4136c8c382678b7a31040",
+  "prompts": {},
+  "humans": {
+    "h_f430e2ee00957b": {
+      "author": "SerraMorec <patatyu6@gmail.com>"
+    }
+  }
+}
