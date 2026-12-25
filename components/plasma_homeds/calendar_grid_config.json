@@ -1,0 +1,216 @@
+{
+    "view": {},
+    "props": {
+        "cellTextColor": {
+            "type": "color",
+            "default": "text.default.primary",
+            "states": [
+                {
+                    "state": [
+                        "single"
+                    ],
+                    "value": "text.inverse.primary"
+                },
+                {
+                    "state": [
+                        "range-start"
+                    ],
+                    "value": "text.inverse.primary"
+                },
+                {
+                    "state": [
+                        "range-end"
+                    ],
+                    "value": "text.inverse.primary"
+                }
+            ]
+        },
+        "cellBackground": {
+            "type": "color",
+            "default": "surface.default.clear",
+            "states": [
+                {
+                    "state": [
+                        "single"
+                    ],
+                    "value": "surface.default.solid-default"
+                },
+                {
+                    "state": [
+                        "range-start"
+                    ],
+                    "value": "surface.default.solid-default"
+                },
+                {
+                    "state": [
+                        "range-end"
+                    ],
+                    "value": "surface.default.solid-default"
+                },
+                {
+                    "state": [
+                        "range-middle"
+                    ],
+                    "value": "surface.default.transparent-secondary"
+                }
+            ]
+        },
+        "cellStrokeColor": {
+            "type": "color",
+            "default": "surface.default.clear",
+            "states": [
+                {
+                    "state": [
+                        "current"
+                    ],
+                    "value": "surface.default.solid-default"
+                },
+                {
+                    "state": [
+                        "single",
+                        "current"
+                    ],
+                    "value": "surface.inverse.solid-default"
+                },
+                {
+                    "state": [
+                        "range-start",
+                        "current"
+                    ],
+                    "value": "surface.inverse.solid-default"
+                },
+                {
+                    "state": [
+                        "range-end",
+                        "current"
+                    ],
+                    "value": "surface.inverse.solid-default"
+                },
+                {
+                    "state": [
+                        "range-middle",
+                        "current"
+                    ],
+                    "value": "surface.default.solid-default"
+                }
+            ]
+        },
+        "cellInternalShape": {
+            "type": "shape",
+            "value": "round.xxs",
+            "adjustment": -2
+        },
+        "cellStrokeWidth": {
+            "type": "dimension",
+            "value": 1
+        },
+        "indicatorSize": {
+            "type": "dimension",
+            "value": 3
+        },
+        "indicatorGap": {
+            "type": "dimension",
+            "value": 2
+        },
+        "indicatorBottomPadding": {
+            "type": "dimension",
+            "value": 4
+        }
+    },
+    "bindings": [
+        {
+            "name": "size",
+            "type": "enum",
+            "values": [
+                "l",
+                "m",
+                "s",
+                "xs"
+            ],
+            "defaultValue": "m"
+        }
+    ],
+    "variations": [
+        {
+            "id": "l",
+            "parent": null,
+            "binding": [
+                {
+                    "name": "size",
+                    "value": "l"
+                }
+            ],
+            "props": {
+                "cellExternalShape": {
+                    "type": "shape",
+                    "value": "round.m"
+                },
+                "cellTextStyle": {
+                    "type": "typography",
+                    "value": "body.l.normal"
+                }
+            }
+        },
+        {
+            "id": "m",
+            "parent": null,
+            "binding": [
+                {
+                    "name": "size",
+                    "value": "m"
+                }
+            ],
+            "props": {
+                "cellExternalShape": {
+                    "type": "shape",
+                    "value": "round.m",
+                    "adjustment": -2
+                },
+                "cellTextStyle": {
+                    "type": "typography",
+                    "value": "body.m.normal"
+                }
+            }
+        },
+        {
+            "id": "s",
+            "parent": null,
+            "binding": [
+                {
+                    "name": "size",
+                    "value": "s"
+                }
+            ],
+            "props": {
+                "cellExternalShape": {
+                    "type": "shape",
+                    "value": "round.s"
+                },
+                "cellTextStyle": {
+                    "type": "typography",
+                    "value": "body.s.normal"
+                }
+            }
+        },
+        {
+            "id": "xs",
+            "parent": null,
+            "binding": [
+                {
+                    "name": "size",
+                    "value": "xs"
+                }
+            ],
+            "props": {
+                "cellExternalShape": {
+                    "type": "shape",
+                    "value": "round.xs"
+                },
+                "cellTextStyle": {
+                    "type": "typography",
+                    "value": "body.xs.normal"
+                }
+            }
+        }
+    ]
+}

@@ -128,6 +128,16 @@
             "config": "card_config.json"
         },
         {
+            "componentName": "calendar",
+            "styleName": "calendar",
+            "config": "calendar_config.json"
+        },
+        {
+            "componentName": "calendar-grid",
+            "styleName": "calendar-grid",
+            "config": "calendar_grid_config.json"
+        },
+        {
             "componentName": "cell",
             "styleName": "cell",
             "config": "cell_config.json"
