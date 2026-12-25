@@ -1,0 +1,228 @@
+{
+    "view": {},
+    "props": {
+        "nextPeriodIcon": {
+            "type": "icon",
+            "value": "disclosure.right.outline.24"
+        },
+        "prevPeriodIcon": {
+            "type": "icon",
+            "value": "disclosure.left.outline.24"
+        },
+        "headerTextColor": {
+            "type": "color",
+            "default": "text.default.primary"
+        },
+        "weekDaysTextColor": {
+            "type": "color",
+            "default": "text.default.primary"
+        },
+        "periodSelectorIconColor": {
+            "type": "color",
+            "default": "text.default.primary"
+        },
+        "periodSelectorIcon": {
+            "type": "icon",
+            "value": "disclosure.down.fill.24"
+        }
+    },
+    "bindings": [
+        {
+            "name": "size",
+            "type": "enum",
+            "values": [
+                "l",
+                "m",
+                "s",
+                "xs"
+            ],
+            "defaultValue": "m"
+        }
+    ],
+    "variations": [
+        {
+            "id": "l",
+            "parent": null,
+            "binding": [
+                {
+                    "name": "size",
+                    "value": "l"
+                }
+            ],
+            "props": {
+                "height": {
+                    "type": "dimension",
+                    "value": 400
+                },
+                "width": {
+                    "type": "dimension",
+                    "value": 392
+                },
+                "headerTextStyle": {
+                    "type": "typography",
+                    "value": "header.h3.bold"
+                },
+                "weekDaysTextStyle": {
+                    "type": "typography",
+                    "value": "body.l.normal"
+                },
+                "headerBottomGap": {
+                    "type": "dimension",
+                    "value": 8
+                },
+                "gridStyle": {
+                    "type": "component_style",
+                    "value": "calendar-grid.l"
+                },
+                "periodButtonStyle": {
+                    "type": "component_style",
+                    "value": "icon-button.l.clear"
+                },
+                "weekDaysHeight": {
+                    "type": "dimension",
+                    "value": 48
+                }
+            }
+        },
+        {
+            "id": "m",
+            "parent": null,
+            "binding": [
+                {
+                    "name": "size",
+                    "value": "m"
+                }
+            ],
+            "props": {
+                 "height": {
+                    "type": "dimension",
+                    "value": 336
+                },
+                "width": {
+                    "type": "dimension",
+                    "value": 336
+                },
+                "weekDaysTextStyle": {
+                    "type": "typography",
+                    "value": "body.m.normal"
+                },
+                "headerTextStyle": {
+                    "type": "typography",
+                    "value": "header.h4.bold"
+                },
+                "headerBottomGap": {
+                    "type": "dimension",
+                    "value": 6
+                },
+                "gridStyle": {
+                    "type": "component_style",
+                    "value": "calendar-grid.m"
+                },
+                "periodButtonStyle": {
+                    "type": "component_style",
+                    "value": "icon-button.m.clear"
+                },
+                "weekDaysHeight": {
+                    "type": "dimension",
+                    "value": 40
+                }
+            }
+        },
+        {
+            "id": "s",
+            "parent": null,
+            "binding": [
+                {
+                    "name": "size",
+                    "value": "s"
+                }
+            ],
+            "props": {
+                 "height": {
+                    "type": "dimension",
+                    "value": 272
+                },
+                "width": {
+                    "type": "dimension",
+                    "value": 280
+                },
+                "weekDaysTextStyle": {
+                    "type": "typography",
+                    "value": "body.s.normal"
+                },
+                "headerTextStyle": {
+                    "type": "typography",
+                    "value": "header.h4.bold"
+                },
+                "headerBottomGap": {
+                    "type": "dimension",
+                    "value": 6
+                },
+                "gridStyle": {
+                    "type": "component_style",
+                    "value": "calendar-grid.s"
+                },
+                "periodButtonStyle": {
+                    "type": "component_style",
+                    "value": "icon-button.s.clear"
+                },
+                "weekDaysHeight": {
+                    "type": "dimension",
+                    "value": 32
+                }
+            }
+        },
+        {
+            "id": "xs",
+            "parent": null,
+            "binding": [
+                {
+                    "name": "size",
+                    "value": "xs"
+                }
+            ],
+            "props": {
+                 "height": {
+                    "type": "dimension",
+                    "value": 248
+                },
+                "width": {
+                    "type": "dimension",
+                    "value": 280
+                },
+                "weekDaysTextStyle": {
+                    "type": "typography",
+                    "value": "body.xs.normal"
+                },
+                "nextPeriodIcon": {
+                    "type": "icon",
+                    "value": "disclosure.right.outline.16"
+                },
+                "prevPeriodIcon": {
+                    "type": "icon",
+                    "value": "disclosure.left.outline.16"
+                },
+                "headerTextStyle": {
+                    "type": "typography",
+                    "value": "header.h5.bold"
+                },
+                "headerBottomGap": {
+                    "type": "dimension",
+                    "value": 6
+                },
+                "gridStyle": {
+                    "type": "component_style",
+                    "value": "calendar-grid.xs"
+                },
+                "periodButtonStyle": {
+                    "type": "component_style",
+                    "value": "icon-button.xs.clear"
+                },
+                "weekDaysHeight": {
+                    "type": "dimension",
+                    "value": 30
+                }
+            }
+        }
+    ]
+}
